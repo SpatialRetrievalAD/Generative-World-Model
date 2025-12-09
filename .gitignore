@@ -1,0 +1,15 @@
+__pycache__
+.vscode
+build
+dist
+*.egg-info
+output
+only_ref+3dpe
+/externals/chamferdist/chamferdist/*.so
+work_dirs
+wandb
+taming
+/externals/*
+src/dwm/tools/dataset_debug.py
+src/dwm/tools/find_video.py
+src/dwm/tools/inspect_pkl.py
